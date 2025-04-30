@@ -10,4 +10,10 @@ All events are coded within the engine itself on a separate scene. This makes it
 This will be covered more in detail on a different page of this wiki.
 
 Songs and Charts are in the same folder: `VsSonicExeUltimate/Assets/Songs/<song name here>`
+
 ![](https://github.com/Olimac31/ExeUltimate-public/blob/main/wiki/imagen_2025-04-30_152123461.png)
+
+Additionally, there's a **Custom Resource** that is necessary for the song's metadata to be usable by the engine.
+This allows it to be displayed on the Freeplay menu (res://Scenes/main-week-menu.tscn).
+
+
