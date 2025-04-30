@@ -6,3 +6,5 @@ Vs. Sonic.EXE ULTIMATE takes [Leather Engine](https://github.com/Leather128/Leat
 Moreover, several functions have been added so that the engine is a bit more flexible and easier to read.
 
 Leather Engine and Vs. Sonic.EXE ULTIMATE are built on **Godot Engine v3.5.3**, which can be found [here](https://godotengine.org/download/archive/3.5.3-stable/).
+
+DISCLAIMER: This wiki is **not a Godot 3 guide** and will not cover its language, UI or features. It's recommendable you have some experience with it beforehand
