@@ -10,4 +10,4 @@ All events are coded within the engine itself on a separate scene. This makes it
 This will be covered more in detail on a different page of this wiki.
 
 Songs and Charts are in the same folder: `VsSonicExeUltimate/Assets/Songs/<song name here>`
-![Song folder](https://imgur.com/a/fJix8mY)
+![Song folder](https://imgur.com/b7tlZTF)
