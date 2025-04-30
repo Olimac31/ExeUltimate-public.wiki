@@ -1,6 +1,9 @@
 Leather Engine was made a long time ago, so modern chart formats aren't supported.
+
 After some testing, I figured out that **Psych 0.6.3** can generate compatible charts, and it's what I used in the Demo.
+
 **Codename Engine** also has the ability to generate compatible charts by exporting to the legacy FNF format (the pre-darnell update format).
+
 
 Charts themselves need to be **very barebones**. No events or special notes will be recognized by the parser, so make sure it only has the basic camera events and the notes themselves.
 **BPM changes** are natively supported, using the "Change BPM" event from base FNF (also present in Psych 0.6.3).
