@@ -16,4 +16,22 @@ Songs and Charts are in the same folder: `VsSonicExeUltimate/Assets/Songs/<song 
 Additionally, there's a **Custom Resource** that is necessary for the song's metadata to be usable by the engine.
 This allows it to be displayed on the Freeplay menu (res://Scenes/main-week-menu.tscn).
 
+![image](https://github.com/user-attachments/assets/b7a754e5-8bd9-407b-ac6c-3797f42b96d2)
+
+The resource in question is called **SongMetadata.gd**, and you can create and edit it inside Godot. You can open it and edit it with a text editor, of course, but working with Godot tools is far easier.
+
+Once you have the chart and Inst + Voices, there's 3 additional steps for it to be properly displayed on the Freeplay Menu:
+1) Add it to the Freeplay Menu array
+
+![image](https://github.com/user-attachments/assets/0ea5b9ea-fecf-49a0-92cf-7e90dda1ebf1)
+
+2) Add it to UnlockedSongs.gd
+
+![image](https://github.com/user-attachments/assets/0ecf433c-8239-4718-a9e7-9d5972575fdf)
+
+3) Add a thumbnail in the exe_thumbnails.png grid and add it as an animation on the exe_thumbnails.tres SpriteFrames resource.
+
+![image](https://github.com/user-attachments/assets/22d503f8-de4f-463d-b4b9-7d4998288356)
+
+After that, it's done! Your new song will be displayed on the Freeplay menu and will be playable :)
 
